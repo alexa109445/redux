@@ -1,6 +1,17 @@
 import { useState } from "react";
-import { Container, Row, Col, Form } from "react-bootstrap";
+import { Container, Row, Col, Form } from "react-bootstrap"; 
+import {Link} from "react-router-dom";
 import Job from "./Job";
+
+<Col xs={10} className="mx-auto my-3 d-flex justify-content-between">
+  <h1 className="display-1">Remote Jobs Search</h1>
+
+  <Link to="/favorites" className="btn btn-warning align-self-center">
+    Favorites
+  </Link>
+</Col>
+
+
 
 const MainSearch = () => {
   const [query, setQuery] = useState("");
